@@ -1,0 +1,680 @@
+001+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+002+ 
+003+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+004+ 
+005+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+006+ 
+007+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+008+ 
+009+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+010+ 
+011+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+012+ 
+013+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+014+ 
+015+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+016+ 
+017+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+018+ 
+019+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+020+ 
+021+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+022+ 
+023+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+024+ 
+025+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+026+ 
+027+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+028+ 
+029+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+030+ 
+031+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+032+ 
+033+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+034+ 
+035+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+036+ 
+037+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+038+ 
+039+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+040+ 
+041+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+042+ 
+043+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+044+ 
+045+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+046+ 
+047+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+048+ 
+049+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+050+ 
+051+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+052+ 
+053+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+054+ 
+055+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+056+ 
+057+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+058+ 
+059+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+060+ 
+061+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+062+ 
+063+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+064+ 
+065+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+066+ 
+067+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+068+ 
+069+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+070+ 
+071+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+072+ 
+073+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+074+ 
+075+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+076+ 
+077+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+078+ 
+079+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+080+ 
+081+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+082+ 
+083+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+084+ 
+085+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+086+ 
+087+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+088+ 
+089+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+090+ 
+091+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+092+ 
+093+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+094+ 
+095+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+096+ 
+097+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+098+ 
+099+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+100+ 
+101+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+102+ 
+103+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+104+ 
+105+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+106+ 
+107+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+108+ 
+109+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+110+ 
+111+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+112+ 
+113+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+114+ 
+115+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+116+ 
+117+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+118+ 
+119+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+120+ 
+121+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+122+ 
+123+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+124+ 
+125+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+126+ 
+127+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+128+ 
+129+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+130+ 
+131+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+132+ 
+133+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+134+ 
+135+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+136+ 
+137+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+138+ 
+139+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+140+ 
+141+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+142+ 
+143+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+144+ 
+145+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+146+ 
+147+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+148+ 
+149+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+150+ 
+151+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+152+ 
+153+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+154+ 
+155+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+156+ 
+157+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+158+ 
+159+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 5
+160+ 
+161+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+162+ 
+163+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+164+ 
+165+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+166+ 
+167+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+168+ 
+169+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+170+ 
+171+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+172+ 
+173+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+174+ 
+175+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+176+ 
+177+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+178+ 
+179+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+180+ 
+181+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+182+ 
+183+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+184+ 
+185+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+186+ 
+187+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+188+ 
+189+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+190+ 
+191+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+192+ 
+193+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+194+ 
+195+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+196+ 
+197+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+198+ 
+199+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+200+ 
+201+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+202+ 
+203+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+204+ 
+205+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+206+ 
+207+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+208+ 
+209+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+210+ 
+211+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+212+ 
+213+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+214+ 
+215+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+216+ 
+217+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+218+ 
+219+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+220+ 
+221+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+222+ 
+223+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+224+ 
+225+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+226+ 
+227+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+228+ 
+229+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+230+ 
+231+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+232+ 
+233+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+234+ 
+235+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+236+ 
+237+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+238+ 
+239+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+240+ 
+241+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+242+ 
+243+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+244+ 
+245+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+246+ 
+247+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+248+ 
+249+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+250+ 
+251+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+252+ 
+253+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+254+ 
+255+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+256+ 
+257+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+258+ 
+259+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+260+ 
+261+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+262+ 
+263+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+264+ 
+265+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+266+ 
+267+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+268+ 
+269+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+270+ 
+271+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+272+ 
+273+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+274+ 
+275+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+276+ 
+277+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+278+ 
+279+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+280+ 
+281+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+282+ 
+283+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+284+ 
+285+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+286+ 
+287+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+288+ 
+289+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+290+ 
+291+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+292+ 
+293+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+294+ 
+295+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+296+ 
+297+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+298+ 
+299+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+300+ 
+301+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+302+ 
+303+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+304+ 
+305+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+306+ 
+307+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+308+ 
+309+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+310+ 
+311+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+312+ 
+313+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+314+ 
+315+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+316+ 
+317+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+318+ 
+319+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+320+ 
+321+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+322+ 
+323+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+324+ 
+325+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+326+ 
+327+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+328+ 
+329+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+330+ 
+331+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+332+ 
+333+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+334+ 
+335+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+336+ 
+337+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+338+ 
+339+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+340+ 
+341+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+342+ 
+343+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+344+ 
+345+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+346+ 
+347+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+348+ 
+349+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+350+ 
+351+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+352+ 
+353+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+354+ 
+355+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+356+ 
+357+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+358+ 
+359+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+360+ 
+361+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+362+ 
+363+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+364+ 
+365+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+366+ 
+367+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+368+ 
+369+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+370+ 
+371+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+372+ 
+373+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+374+ 
+375+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+376+ 
+377+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+378+ 
+379+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+380+ 
+381+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+382+ 
+383+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+384+ 
+385+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+386+ 
+387+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+388+ 
+389+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+390+ 
+391+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+392+ 
+393+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+394+ 
+395+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+396+ 
+397+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+398+ 
+399+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+400+ 
+401+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+402+ 
+403+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+404+ 
+405+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+406+ 
+407+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+408+ 
+409+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+410+ 
+411+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+412+ 
+413+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+414+ 
+415+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+416+ 
+417+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+418+ 
+419+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+420+ 
+421+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+422+ 
+423+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+424+ 
+425+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+426+ 
+427+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+428+ 
+429+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+430+ 
+431+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+432+ 
+433+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+434+ 
+435+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+436+ 
+437+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+438+ 
+439+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+440+ 
+441+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+442+ 
+443+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+444+ 
+445+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+446+ 
+447+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+448+ 
+449+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+450+ 
+451+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+452+ 
+453+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+454+ 
+455+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+456+ 
+457+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+458+ 
+459+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+460+ 
+461+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+462+ 
+463+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+464+ 
+465+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+466+ 
+467+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+468+ 
+469+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+470+ 
+471+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+472+ 
+473+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+474+ 
+475+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+476+ 
+477+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+478+ 
+479+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 6
+480+ 
+481+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+482+ 
+483+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+484+ 
+485+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+486+ 
+487+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+488+ 
+489+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+490+ 
+491+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+492+ 
+493+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+494+ 
+495+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+496+ 
+497+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+498+ 
+499+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+500+ 
+501+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+502+ 
+503+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+504+ 
+505+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+506+ 
+507+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+508+ 
+509+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+510+ 
+511+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+512+ 
+513+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+514+ 
+515+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+516+ 
+517+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+518+ 
+519+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+520+ 
+521+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+522+ 
+523+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+524+ 
+525+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+526+ 
+527+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+528+ 
+529+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+530+ 
+531+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+532+ 
+533+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+534+ 
+535+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+536+ 
+537+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+538+ 
+539+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+540+ 
+541+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+542+ 
+543+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+544+ 
+545+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+546+ 
+547+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+548+ 
+549+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+550+ 
+551+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+552+ 
+553+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+554+ 
+555+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+556+ 
+557+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+558+ 
+559+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+560+ 
+561+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+562+ 
+563+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+564+ 
+565+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+566+ 
+567+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+568+ 
+569+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+570+ 
+571+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+572+ 
+573+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+574+ 
+575+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+576+ 
+577+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+578+ 
+579+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+580+ 
+581+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+582+ 
+583+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+584+ 
+585+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+586+ 
+587+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+588+ 
+589+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+590+ 
+591+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+592+ 
+593+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+594+ 
+595+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+596+ 
+597+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+598+ 
+599+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+600+ 
+601+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+602+ 
+603+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+604+ 
+605+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+606+ 
+607+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+608+ 
+609+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+610+ 
+611+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+612+ 
+613+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+614+ 
+615+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+616+ 
+617+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+618+ 
+619+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+620+ 
+621+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+622+ 
+623+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+624+ 
+625+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+626+ 
+627+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+628+ 
+629+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+630+ 
+631+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+632+ 
+633+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+634+ 
+635+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+636+ 
+637+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+638+ 
+639+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+640+ 
+641+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+642+ 
+643+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+644+ 
+645+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+646+ 
+647+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+648+ 
+649+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+650+ 
+651+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+652+ 
+653+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+654+ 
+655+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+656+ 
+657+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+658+ 
+659+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+660+ 
+661+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+662+ 
+663+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+664+ 
+665+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+666+ 
+667+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+668+ 
+669+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+670+ 
+671+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+672+ 
+673+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+674+ 
+675+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+676+ 
+677+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+678+ 
+679+ Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/013-draw-rect.php on line 7
+     drawRect completed successfully

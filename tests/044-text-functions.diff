@@ -1,0 +1,7 @@
+--
+     Multiple characters: OK
+     Cursor positioning: OK
+     All text function tests passed
+019+ Segmentation fault (core dumped)
+020+ 
+021+ Termsig=11

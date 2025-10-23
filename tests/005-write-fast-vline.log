@@ -1,0 +1,233 @@
+
+---- EXPECTED OUTPUT
+writeFastVLine completed successfully
+---- ACTUAL OUTPUT
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 5
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 6
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+
+Warning: SSD1306::drawPixel(): Display buffer not allocated. Call begin() first. in /home/angel/Development/PHP/extensions/phpdafruit/php-ssd1306-i2c/tests/005-write-fast-vline.php on line 7
+writeFastVLine completed successfully
+---- FAILED

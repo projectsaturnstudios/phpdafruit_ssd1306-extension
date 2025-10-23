@@ -1,0 +1,21 @@
+setCursor(10, 5): OK
+getCursorX(): 10
+getCursorY(): 5
+setTextSize(2): OK
+setTextSize(3, 2): OK
+setTextColor(1): OK
+setTextColor(1, 0): OK
+setTextWrap(true): OK
+setTextWrap(false): OK
+cp437(): OK
+cp437(true): OK
+cp437(false): OK
+drawChar(0, 0, 65, 1, 0, 1): OK
+drawChar(10, 0, 66, 1, 0, 2, 2): OK
+drawChar(30, 0, 67, 1, 0, 3, 1): OK
+Multiple characters: OK
+Cursor positioning: OK
+All text function tests passed
+Segmentation fault (core dumped)
+
+Termsig=11
